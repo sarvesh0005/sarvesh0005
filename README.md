@@ -1,20 +1,18 @@
 # Hi, I'm Sarvesh Maurya 👋
 
-### Machine Learning Engineer | Production ML • MLOps • Forecasting • FinTech
+### Quantitative Research | Statistics • Time Series • Forecasting
 
-I build **production-ready machine learning systems** that go beyond notebooks from data pipelines and feature engineering to model training, serving, APIs, containerization, and deployment.
+I have a **Masters in Operations Research from IIT Bombay** and a **Bachelors in Statistics from BHU**. My work focuses on applying statistical and quantitative methods to understand data, model uncertainty, and solve decision-making problems.
 
-My background in **Statistics + Operations Research** helps me approach ML from both a modeling and decision-making perspective.
+I’m particularly interested in **financial markets, time-series analysis, forecasting, quantitative modelling, and portfolio optimization**.
 
 ---
 
-## 🔧 What I Build
+## 🔧 What I Work On
 
-- **Production ML Systems** — model serving, APIs, testing, Docker & deployment
-- **Forecasting & Time Series** — demand forecasting, predictive modeling & decision systems
-- **FinTech Solutions** — financial data pipelines, predictive modeling & risk-oriented ML
-- **Optimization** — combining ML with Operations Research for better decisions
-- **Applied AI** — NLP, RAG & LLM-based applications
+- **Time Series & Forecasting** — statistical modelling, feature engineering, periodicity analysis, and forecasting
+- **Quantitative Research** — statistical analysis, hypothesis testing, financial data analysis, and quantitative modelling
+- **Portfolio & Optimization** — portfolio construction, risk analysis, asset allocation, and optimization
 
 ---
 
@@ -22,13 +20,13 @@ My background in **Statistics + Operations Research** helps me approach ML from 
 
 **Languages:** Python · SQL
 
-**ML:** Scikit-learn · XGBoost · LightGBM · PyTorch
+**Data & Statistics:** NumPy · Pandas · SciPy · Statsmodels
 
-**ML Engineering:** FastAPI · Pydantic · Docker · Pytest · GitHub Actions
+**Machine Learning:** Scikit-learn · XGBoost · LightGBM
 
-**Data & MLOps:** Pandas · NumPy · PostgreSQL
+**Quant & Optimization:** Time Series · Statistical Modelling · Portfolio Optimization · Mathematical Optimization
 
-**GenAI:** Transformers · RAG · LoRA · QLoRA · Vector Databases
+**Visualization:** Matplotlib
 
 ---
 
