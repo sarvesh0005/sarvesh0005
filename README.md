@@ -39,11 +39,9 @@ Production ML API using XGBoost, FastAPI, Docker & cloud deployment.
 🔹 **[Demand Forecasting](YOUR_REPO_LINK)**  
 End-to-end time-series forecasting and ML pipeline focused on real-world demand planning.
 
-🔹 **[FinSight](YOUR_REPO_LINK)**  
-Financial data pipeline for ingestion, transformation and downstream ML/analytics.
 
-🔹 **[Forecasting & Optimization](YOUR_REPO_LINK)**  
-Combining predictive models with mathematical optimization for operational decision-making.
+🔹 **[Periodic Signal Forecasting & Long-Horizon Time-Series Modeling](https://github.com/sarvesh0005/signal-forecasting-assignment)**  
+Modeled and extrapolated the signal 6 months ahead by combining nonlinear trend and 11.42-day harmonic structure.
 
 ---
 
