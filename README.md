@@ -1,6 +1,6 @@
 # Hi, I'm Sarvesh Maurya 👋
 
-### Quantitative Research | Statistics • Time Series • Forecasting
+### Quantitative Researcher | Statistics
 
 I have a **Masters in Operations Research from IIT Bombay** and a **Bachelors in Statistics from BHU**. My work focuses on applying statistical and quantitative methods to understand data, model uncertainty, and solve decision-making problems.
 
